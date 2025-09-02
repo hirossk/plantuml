@@ -1,0 +1,14 @@
+@startuml usecase_diagram
+left to right direction
+actor 顧客
+actor 銀行員
+
+rectangle "金融機関システム" {
+	顧客 -- (預金する)
+	顧客 -- (借入する)
+	顧客 -- (投資する)
+    (預金する) -- 銀行員
+	(借入する) -- 銀行員
+	(投資する) -- 銀行員
+}
+@enduml

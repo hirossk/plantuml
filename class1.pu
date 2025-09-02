@@ -1,0 +1,14 @@
+@startuml
+class 動物 {
+	+名前: String
+	+年齢: int
+	+鳴く(): void
+}
+
+class 犬 {
+	+種類: String
+	+吠える(): void
+}
+
+動物 <|-- 犬
+@enduml

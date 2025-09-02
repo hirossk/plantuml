@@ -1,0 +1,7 @@
+@startuml state_transition
+left to right direction
+[*] --> ログイン
+ログイン --> トップページ : ログイン成功
+トップページ --> ヘルプ : ヘルプボタン
+ヘルプ --> トップページ : 戻る
+@enduml

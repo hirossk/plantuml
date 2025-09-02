@@ -1,0 +1,14 @@
+@startuml
+left to right direction
+entity "学校" as School {
+}
+
+entity "学級" as Class {
+}
+
+entity "生徒" as Student {
+}
+
+School ||--o{ Class : 集約
+Class ||--o{ Student : 集約
+@enduml
